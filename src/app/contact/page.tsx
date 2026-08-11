@@ -38,7 +38,7 @@ export default function ContactPage() {
               <p>
                 If the chat widget doesn&apos;t open, you can click the bubble
                 in the corner or reach us directly at{" "}
-                <a href="mailto:hello@leadspilotai.com">
+                <a href="mailto:john.palmer@leadspilotai.com">
                   hello@leadspilotai.com
                 </a>
                 .

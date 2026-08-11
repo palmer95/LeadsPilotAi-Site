@@ -68,7 +68,7 @@ export default function RootLayout({
                         Contact
                       </Link>
                       <a
-                        href="mailto:hello@leadspilotai.com"
+                        href="mailto:john.palmer@leadspilotai.com"
                         className="footer-link"
                       >
                         hello@leadspilotai.com
