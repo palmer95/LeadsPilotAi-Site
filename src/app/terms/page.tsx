@@ -45,7 +45,7 @@ export default function TermsOfServicePage() {
         <h2>4. Lifetime Charter Offer</h2>
         <p>
           Our &quot;Lifetime Charter&quot; plan is a one-time fee for lifetime
-          access to the features defined in the &quot;Prestige&quot; plan at the
+          access to the features defined in the &quot;Pro&quot; plan at the
           time of purchase. This offer is subject to a recurring monthly
           maintenance and API fee to cover ongoing operational costs.
           &quot;Lifetime&quot; refers to the lifetime of the LeadsPilotAI

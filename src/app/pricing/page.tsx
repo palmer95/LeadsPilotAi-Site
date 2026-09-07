@@ -125,9 +125,9 @@ export default function PricingPage() {
       price: "$4,997",
       pricePeriod: "one-time",
       description:
-        "A limited offer for our first 25 founding businesses. Includes all Prestige features, for life.",
+        "A limited offer for our first 25 founding businesses. Includes all Pro features, for life.",
       features: [
-        "All features from the Prestige Plan",
+        "All features from the Pro plan",
         "Lifetime feature updates",
         "Priority access to new betas",
         "+ $49/mo for API & hosting costs",
