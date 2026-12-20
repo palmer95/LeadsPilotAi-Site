@@ -19,7 +19,7 @@ export default function AdminLoginPage() {
 
     try {
       const res = await fetch(
-        "https://leadspilotai.onrender.com/api/admin/login",
+        "https://leadspilotai-backend-production.up.railway.app/api/admin/login",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },

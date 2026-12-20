@@ -34,7 +34,7 @@ export default function SetupForm() {
 
     try {
       const res = await fetch(
-        "https://leadspilotai.onrender.com/api/admin/login-with-token",
+        "https://leadspilotai-backend-production.up.railway.app/api/admin/login-with-token",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },

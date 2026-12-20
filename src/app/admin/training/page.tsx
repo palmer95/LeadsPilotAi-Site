@@ -27,7 +27,7 @@ export default function TrainingPage() {
       try {
         const token = localStorage.getItem("authToken");
         const res = await fetch(
-          "https://leadspilotai.onrender.com/api/admin/training/",
+          "https://leadspilotai-backend-production.up.railway.app/api/admin/training/",
           {
             headers: { Authorization: `Bearer ${token}` },
           }
@@ -53,7 +53,7 @@ export default function TrainingPage() {
     try {
       const token = localStorage.getItem("authToken");
       const res = await fetch(
-        "https://leadspilotai.onrender.com/api/admin/training/",
+        "https://leadspilotai-backend-production.up.railway.app/api/admin/training/",
         {
           method: "POST",
           headers: {
@@ -88,7 +88,7 @@ export default function TrainingPage() {
       if (!Array.isArray(parsed)) throw new Error("File must contain a JSON array.");
       const token = localStorage.getItem("authToken");
       const res = await fetch(
-        "https://leadspilotai.onrender.com/api/admin/training/upload",
+        "https://leadspilotai-backend-production.up.railway.app/api/admin/training/upload",
         {
           method: "POST",
           headers: {
@@ -117,7 +117,7 @@ export default function TrainingPage() {
     try {
       const token = localStorage.getItem("authToken");
       const res = await fetch(
-        `https://leadspilotai.onrender.com/api/admin/training/${id}`,
+        `https://leadspilotai-backend-production.up.railway.app/api/admin/training/${id}`,
         {
           method: "DELETE",
           headers: { Authorization: `Bearer ${token}` },

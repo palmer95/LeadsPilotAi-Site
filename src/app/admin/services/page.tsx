@@ -33,7 +33,7 @@ export default function ServicesPage() {
         if (!token) throw new Error("Authentication token not found.");
 
         const res = await fetch(
-          "https://leadspilotai.onrender.com/api/admin/services/",
+          "https://leadspilotai-backend-production.up.railway.app/api/admin/services/",
           {
             headers: { Authorization: `Bearer ${token}` },
           }
@@ -67,7 +67,7 @@ export default function ServicesPage() {
       if (!token) throw new Error("Authentication token not found.");
 
       const res = await fetch(
-        "https://leadspilotai.onrender.com/api/admin/services/",
+        "https://leadspilotai-backend-production.up.railway.app/api/admin/services/",
         {
           method: "POST",
           headers: {
@@ -100,7 +100,7 @@ export default function ServicesPage() {
       if (!token) throw new Error("Authentication token not found.");
 
       await fetch(
-        `https://leadspilotai.onrender.com/api/admin/services/${serviceId}`,
+        `https://leadspilotai-backend-production.up.railway.app/api/admin/services/${serviceId}`,
         {
           method: "DELETE",
           headers: { Authorization: `Bearer ${token}` },

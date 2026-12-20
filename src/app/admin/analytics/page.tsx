@@ -1,7 +1,7 @@
 "use client";
 import { useState, useEffect, useMemo } from "react";
 
-const API = "https://leadspilotai.onrender.com";
+const API = "https://leadspilotai-backend-production.up.railway.app";
 
 type Message = { user: string; bot: string; timestamp: string | null };
 type Conversation = {

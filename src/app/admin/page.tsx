@@ -97,9 +97,9 @@ export default function AdminDashboard() {
         const headers = { Authorization: `Bearer ${token}` };
 
         const [verifyRes, leadsRes, calRes] = await Promise.all([
-          fetch("https://leadspilotai.onrender.com/api/admin/verify-token", { headers }),
-          fetch("https://leadspilotai.onrender.com/api/admin/data/leads", { headers }),
-          fetch("https://leadspilotai.onrender.com/api/admin/calendar/", { headers }),
+          fetch("https://leadspilotai-backend-production.up.railway.app/api/admin/verify-token", { headers }),
+          fetch("https://leadspilotai-backend-production.up.railway.app/api/admin/data/leads", { headers }),
+          fetch("https://leadspilotai-backend-production.up.railway.app/api/admin/calendar/", { headers }),
         ]);
 
         if (!verifyRes.ok || !leadsRes.ok || !calRes.ok) {
@@ -169,7 +169,7 @@ export default function AdminDashboard() {
     const token = localStorage.getItem("authToken");
     if (!token || oauthLoading) return;
     setOauthLoading(true);
-    const oauthUrl = `https://leadspilotai.onrender.com/api/admin/calendar/oauth-start?token=${encodeURIComponent(token)}`;
+    const oauthUrl = `https://leadspilotai-backend-production.up.railway.app/api/admin/calendar/oauth-start?token=${encodeURIComponent(token)}`;
     window.location.href = oauthUrl;
   };
 
