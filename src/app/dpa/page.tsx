@@ -105,7 +105,7 @@ export default function DataProcessingAddendumPage() {
         <ul>
           <li>OpenAI: AI chat responses and embeddings</li>
           <li>MongoDB Atlas: database storage</li>
-          <li>Render: backend hosting</li>
+          <li>Railway: backend hosting</li>
           <li>Vercel: website and widget hosting</li>
           <li>Google: calendar bookings and email delivery</li>
         </ul>

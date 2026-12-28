@@ -155,7 +155,7 @@ export default function PrivacyPolicyPage() {
             <ul>
               <li>OpenAI: generating chat replies and search embeddings</li>
               <li>MongoDB Atlas: database storage</li>
-              <li>Render: backend hosting</li>
+              <li>Railway: backend hosting</li>
               <li>Vercel: website hosting</li>
               <li>Google: calendar bookings and email delivery</li>
               <li>Stripe: payment processing (Clients only)</li>
