@@ -84,6 +84,9 @@ export default function RootLayout({
                       <Link href="/terms" className="footer-link">
                         Terms of Service
                       </Link>
+                      <Link href="/dpa" className="footer-link">
+                        Data Processing Addendum
+                      </Link>
                     </div>
                   </div>
                 </div>
